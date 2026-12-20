@@ -1,10 +1,10 @@
 [
   {
-    "query_id": "ea0b1744-e7b7-4608-952b-fab5e95c6696",
+    "query_id": "5230820e-726b-4610-afc0-65f87eb87d6e",
     "question": "Who should be responsible for PIPEDA compliance?",
-    "answer": "[S1] to a third party for processing.\n You have appointed at least one person to be responsible for the\n  organization’s overall compliance with PIPEDA.\n You have directed staff through policy, procedure or training to provide\n  the name, address and phone number of the PIPEDA contact person to\n  individuals when requested.\n You use contractual agreements to ensure a comparable level of privacy\n  protection is offered to personal information while it is in the custody\n  of a third party for processing.\n You have verified that third parties have implemented the privacy\n  controls stated in any contractual agreements.\n You are accountable for the protection of personal information.\n\n[S2] Checklist for Principle 10 – Challenging Compliance\n\n\n Statement                                                    Assessment                 Evidence                    Actions\n                                                               Met     Not Met     Partially\n                                                                                  Met\n You enable individuals to address compliance challenges to the designated\n  individual responsible for PIPEDA.\n You have policies and procedures in place for receiving and responding\n  to complaints or inquiries about your personal information handling policies\n and practices.\n You advise individuals or complainants of the existence of all relevant\n  complaint processes, including the right to make a complaint to a\n  regulatory body.\n You investigate all complaints you receive about your personal information\n  handling policies and practices.\n You modify your actions if a complaint is substantiated, and take steps",
+    "answer": "[S1] PIPEDA Fair Information Principle 1 – Accountability\n\nYour responsibilities\n\nComply with all 10 fair information principles.\n\nAppoint someone to be responsible for your organization’s PIPEDA compliance.\n\nProtect all personal information held by your organization, including any personal information you transfer to a third party for processing.\n\nDevelop and implement personal information policies and practices.\n\nHow to fulfill these responsibilities\n\nDevelop a privacy management program\n\nThis program should be designed, at a minimum, to comply with the law, including the 10 fair information principles.\n\nIt should identify your organization’s designated privacy official, and communicate that person’s name or title internally and externally (e.g. on your website or in publications).\n\nYour designated privacy official should have the support of senior management and the authority to intervene on privacy issues.\n\n[S2] lfill these responsibilities and offers some tips.\nwould generally be considered inappropriate by a\nreasonable person (i.e., no-go zones):                                                1  Be accountable\n\n■collecting, using or disclosing personal information\n                                            Your responsibilities   in ways that are otherwise unlawful;\n■profiling or categorizing individuals in a way\n                                       ■Comply with all 10 fair information principles.   that leads to unfair, unethical or discriminatory\n                                            ■Appoint someone to be responsible for your  treatment contrary to human rights law;\n                                                                 organization’s PIPEDA compliance.■collecting, using or disclosing personal information\n                                                 ■Protect all personal information held by your   for purposes that are known or likely to cause",
     "mode": "Extractive evidence (no LLM)",
-    "embedding": "BAAI/bge-small-en-v1.5",
+    "embedding": "TF-IDF + TruncatedSVD (offline LSA)",
     "settings": {
       "question": "Who should be responsible for PIPEDA compliance?",
       "strategy": "recursive",
@@ -13,31 +13,9 @@
       "k": 5,
       "engine": "evidence"
     },
-    "retrieval_ms": 25.31,
-    "total_ms": 25.45,
+    "retrieval_ms": 15.23,
+    "total_ms": 15.52,
     "sources": [
-      {
-        "id": "d1674fb2096484cf579c",
-        "filename": "pipeda_self_assessment.pdf",
-        "reference": "Page 39",
-        "parser": "PyMuPDF",
-        "start": 883,
-        "end": 1569,
-        "text": " to a third party for processing.\n You have appointed at least one person to be responsible for the\n  organization’s overall compliance with PIPEDA.\n You have directed staff through policy, procedure or training to provide\n  the name, address and phone number of the PIPEDA contact person to\n  individuals when requested.\n You use contractual agreements to ensure a comparable level of privacy\n  protection is offered to personal information while it is in the custody\n  of a third party for processing.\n You have verified that third parties have implemented the privacy\n  controls stated in any contractual agreements.\n You are accountable for the protection of personal information.\n\n",
-        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
-        "score": 0.825984
-      },
-      {
-        "id": "6ee1961aeb0b575a1833",
-        "filename": "pipeda_self_assessment.pdf",
-        "reference": "Page 45",
-        "parser": "PyMuPDF",
-        "start": 0,
-        "end": 981,
-        "text": "Checklist for Principle 10 – Challenging Compliance\n\n\n Statement                                                    Assessment                 Evidence                    Actions\n                                                               Met     Not Met     Partially\n                                                                                  Met\n You enable individuals to address compliance challenges to the designated\n  individual responsible for PIPEDA.\n You have policies and procedures in place for receiving and responding\n  to complaints or inquiries about your personal information handling policies\n and practices.\n You advise individuals or complainants of the existence of all relevant\n  complaint processes, including the right to make a complaint to a\n  regulatory body.\n You investigate all complaints you receive about your personal information\n  handling policies and practices.\n You modify your actions if a complaint is substantiated, and take steps\n",
-        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
-        "score": 0.825702
-      },
       {
         "id": "22fbbfa5ddcfca0b9893",
         "filename": "accountability.txt",
@@ -47,7 +25,18 @@
         "end": 920,
         "text": "PIPEDA Fair Information Principle 1 – Accountability\n\nYour responsibilities\n\nComply with all 10 fair information principles.\n\nAppoint someone to be responsible for your organization’s PIPEDA compliance.\n\nProtect all personal information held by your organization, including any personal information you transfer to a third party for processing.\n\nDevelop and implement personal information policies and practices.\n\nHow to fulfill these responsibilities\n\nDevelop a privacy management program\n\nThis program should be designed, at a minimum, to comply with the law, including the 10 fair information principles.\n\nIt should identify your organization’s designated privacy official, and communicate that person’s name or title internally and externally (e.g. on your website or in publications).\n\nYour designated privacy official should have the support of senior management and the authority to intervene on privacy issues.\n\n",
         "sha256": "506e724be1927e7598849cff8286db7ccf854f309c5ab1ed939a6dc9800a4b16",
-        "score": 0.821519
+        "score": 0.516967
+      },
+      {
+        "id": "6716fc25b763226ce18c",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 9",
+        "parser": "PyMuPDF",
+        "start": 838,
+        "end": 1816,
+        "text": "lfill these responsibilities and offers some tips.\nwould generally be considered inappropriate by a\nreasonable person (i.e., no-go zones):                                                1  Be accountable\n\n■collecting, using or disclosing personal information\n                                            Your responsibilities   in ways that are otherwise unlawful;\n■profiling or categorizing individuals in a way\n                                       ■Comply with all 10 fair information principles.   that leads to unfair, unethical or discriminatory\n                                            ■Appoint someone to be responsible for your  treatment contrary to human rights law;\n                                                                 organization’s PIPEDA compliance.■collecting, using or disclosing personal information\n                                                 ■Protect all personal information held by your   for purposes that are known or likely to cause\n",
+        "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+        "score": 0.481872
       },
       {
         "id": "a1c76ded9d601b702f3c",
@@ -58,18 +47,177 @@
         "end": 936,
         "text": "Here are a few highlights for each principle, to give you a sense of what they mean and what you\ncan do to fulfill your responsibilities.\n\nIt is important for all businesses subject to PIPEDA to fully familiarize themselves and be\ncompliant with consent obligations – outlined in detail in this guidance.\n\n\n\nSLIDE 10 – Accountability\n\nYour organization is responsible for personal information under its control.\n\nDevelop and implement personal information policies and practices, and train your staff. Appoint\nsomeone in your business to be responsible for privacy compliance.\n\nMake sure your staff knows who this person is, and that customers can easily contact this person\nif needed.\n\nIt’s also important to make sure your staff can explain your privacy policy to customers.\n\n\nSLIDE 11 – Identifying purpose\n\nClearly explain to your customers what personal information you’re collecting and why, before\nor at the time of collection.\n\n",
         "sha256": "d631f3de6863689d47e26c5cef0b7823efcff2eb9c7a4d006c8cddd92396150d",
-        "score": 0.818646
+        "score": 0.479147
       },
       {
-        "id": "a3e0e6eb6a0ca31da398",
-        "filename": "privacy_guide_business.pdf",
+        "id": "2e78247fd63129f4abd7",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 39",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 983,
+        "text": "Checklist for Principle 1 – Accountability\n\n\n Statement                                                    Assessment                 Evidence                    Actions\n                                                               Met     Not Met     Partially\n                                                                                  Met\n You have reviewed your privacy policies and are satisfied that they\n  are complete and easy to understand.\n You have clearly delineated who, within your organization, is responsible\n  for privacy governance and management.\n You have privacy policies and practices that apply to the personal\n  information of your employees as well as that of your customers.\n  Your privacy framework clearly articulates that you will be responsible for\n  all personal information you hold or control, including information which\n has been transferred to a third party for processing.\n You have appointed at least one person to be responsible for the\n",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.477652
+      },
+      {
+        "id": "d1674fb2096484cf579c",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 39",
+        "parser": "PyMuPDF",
+        "start": 883,
+        "end": 1569,
+        "text": " to a third party for processing.\n You have appointed at least one person to be responsible for the\n  organization’s overall compliance with PIPEDA.\n You have directed staff through policy, procedure or training to provide\n  the name, address and phone number of the PIPEDA contact person to\n  individuals when requested.\n You use contractual agreements to ensure a comparable level of privacy\n  protection is offered to personal information while it is in the custody\n  of a third party for processing.\n You have verified that third parties have implemented the privacy\n  controls stated in any contractual agreements.\n You are accountable for the protection of personal information.\n\n",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.414634
+      }
+    ]
+  },
+  {
+    "query_id": "453b56d7-3bf8-4f56-a32f-5bfb3f116219",
+    "question": "What does limiting collection mean?",
+    "answer": "[S1] ................................................................................................ 13\nPrinciple 4 – Limiting Collection ............................................................................................................................... 17\nPrinciple 5 – Limiting Use, Disclosure, and Retention ........................................................................................... 19\nPrinciple 6 – Accuracy ................................................................................................................................................. 21\nPrinciple 7 – Safeguards ............................................................................................................................................... 23\nPrinciple 8 – Openness.................................................................................................................................................. 27\n\n[S2] nciple 3 - Consent);\n         ––  Allowing individuals to withdraw consent (Principle 3 - Consent);\n         ––  Limiting the collection of personal information (in both amount and type of information as\n           well as without misleading or deceiving individuals) to that which is necessary for purposes\n            identified and ensuring it is collected by fair and lawful means (Principle 4 – Limiting Collection).\n         ––  Retaining and destroying personal information (Principle 5 - Limiting Use, Disclosure, and Retention);\n         ––  Ensuring that information is correct, complete, and up-to-date (Principle 6 - Accuracy);\n         ––  Ensuring adequate security measures (Principle 7 - Safeguards);\n         ––  Making information on policies and practices available to the public (Principle 8 - Openness);\n         ––  Receiving and processing access requests (Principle 9 - Individual Access);",
+    "mode": "Extractive evidence (no LLM)",
+    "embedding": "TF-IDF + TruncatedSVD (offline LSA)",
+    "settings": {
+      "question": "What does limiting collection mean?",
+      "strategy": "recursive",
+      "size": 1000,
+      "overlap": 100,
+      "k": 5,
+      "engine": "evidence"
+    },
+    "retrieval_ms": 7.01,
+    "total_ms": 7.1,
+    "sources": [
+      {
+        "id": "c101fbe299065861fef6",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 2",
+        "parser": "PyMuPDF",
+        "start": 816,
+        "end": 1746,
+        "text": "................................................................................................ 13\nPrinciple 4 – Limiting Collection ............................................................................................................................... 17\nPrinciple 5 – Limiting Use, Disclosure, and Retention ........................................................................................... 19\nPrinciple 6 – Accuracy ................................................................................................................................................. 21\nPrinciple 7 – Safeguards ............................................................................................................................................... 23\nPrinciple 8 – Openness.................................................................................................................................................. 27\n",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.64515
+      },
+      {
+        "id": "ed03a73d6acaf93d70e3",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 7",
+        "parser": "PyMuPDF",
+        "start": 1249,
+        "end": 2163,
+        "text": "nciple 3 - Consent);\n         ––  Allowing individuals to withdraw consent (Principle 3 - Consent);\n         ––  Limiting the collection of personal information (in both amount and type of information as\n           well as without misleading or deceiving individuals) to that which is necessary for purposes\n            identified and ensuring it is collected by fair and lawful means (Principle 4 – Limiting Collection).\n         ––  Retaining and destroying personal information (Principle 5 - Limiting Use, Disclosure, and Retention);\n         ––  Ensuring that information is correct, complete, and up-to-date (Principle 6 - Accuracy);\n         ––  Ensuring adequate security measures (Principle 7 - Safeguards);\n         ––  Making information on policies and practices available to the public (Principle 8 - Openness);\n         ––  Receiving and processing access requests (Principle 9 - Individual Access);\n",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.530939
+      },
+      {
+        "id": "50d663b707af2705748c",
+        "filename": "pipeda_self_assessment.pdf",
         "reference": "Page 3",
         "parser": "PyMuPDF",
-        "start": 652,
-        "end": 1590,
-        "text": "r responsibilities under PIPEDA. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n\nFair information principles. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6\n    1  Be accountable. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7\n   2  Identify the purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10\n   3  Obtain valid, informed consent. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12\n   4  Limit collection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15\n   5  Limit use, disclosure and retention. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n   6 Be accurate. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18\n    7  Use appropriate safeguards. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19\n",
+        "start": 2724,
+        "end": 3236,
+        "text": "• A replacement or substitution for PIPEDA; or\n   •  Relevant for legislation other than PIPEDA.\n\n\n\n1 These ten principles are: Accountability, Identifying Purpose, Consent, Limiting Collection, Limiting Use Disclosure and Retention, Accuracy, Safeguards, Openness, Individual Access,\nand Challenging Compliance.\n\n                                                                                             office of the privacy commissioner of canada  PIPEDA Self-Assessment Tool                               3",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.492313
+      },
+      {
+        "id": "2539878aad50be3ca34f",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 7",
+        "parser": "PyMuPDF",
+        "start": 2189,
+        "end": 2873,
+        "text": "ction\n  person in relation to their employment or profession;     5.   Limiting use, disclosure and\n■an individual’s collection, use or disclosure of                retention\n   personal information strictly for personal purposes       6.  Accuracy\n   (e.g. personal greeting card list); and                        7.   Safeguards\n■an organization’s collection, use or disclosure of           8.  Openness\n   personal information solely for journalistic, artistic        9.   Individual access\n  or literary purposes.                                      10. Challenging compliance\n\n                                                                                                    5",
         "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
-        "score": 0.801158
+        "score": 0.41662
+      },
+      {
+        "id": "be6dba6cc7952fbb4e15",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 7",
+        "parser": "PyMuPDF",
+        "start": 1306,
+        "end": 2289,
+        "text": "nformation, which are\nWhat is not covered by PIPEDA?              set out in Schedule 1 of PIPEDA.\n\nThere are some instances where PIPEDA does not        By following these principles, you will contribute\napply. Some examples include:                              to building trust in your business and in the digital\n                                                   economy.\n■personal information handled by federal government\n   organizations listed under the Privacy Act;            The principles are:\n■provincial or territorial governments and their agents;\n■business contact information such as an employee’s       1.   Accountability\n  name, title, business address, telephone number or        2.   Identifying purposes\n  email address that is collected, used or disclosed           3.  Consent\n   solely for the purpose of communicating with that        4.   Limiting collection\n  person in relation to their employment or profession;     5.   Limiting use, disclosure and\n",
+        "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+        "score": 0.411658
+      }
+    ]
+  },
+  {
+    "query_id": "214f59a5-0cd8-4daa-b708-72387c29bb74",
+    "question": "How many tips are in the privacy policy tips fact sheet?",
+    "answer": "10 [S1]",
+    "mode": "FLAN-T5-small LLM (verified extractive answer)",
+    "embedding": "TF-IDF + TruncatedSVD (offline LSA)",
+    "settings": {
+      "question": "How many tips are in the privacy policy tips fact sheet?",
+      "strategy": "recursive",
+      "size": 1000,
+      "overlap": 100,
+      "k": 5,
+      "engine": "flan"
+    },
+    "retrieval_ms": 10.65,
+    "total_ms": 1345.92,
+    "sources": [
+      {
+        "id": "bdf53302f8e25c469389",
+        "filename": "privacy_policy_tips.pdf",
+        "reference": "Page 1",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 827,
+        "text": "10 Tips for a Better Online Privacy Policy and Improved\n              Privacy Practice Transparency\nOffice of the Privacy Commissioner of Canada | Web fact sheet converted to PDF for coursework.\nFact sheet: Ten Tips for a Better Online Privacy Policy and Improved Privacy Practice Transparency\n\n10 Tips for a Better Online Privacy Policy and Improved Privacy Practice Transparency\n\nEvery organization subject to the Personal Information Protection and Electronic Documents Act (PIPEDA) is required\nto make information available to individuals about its personal information management policies and practices. A good\nprivacy policy is one of the important ways in which an organization can meet this obligation, foster public trust and\nstrengthen customer loyalty.\n\nProvide information that is relevant to your users/customers\n\n",
+        "sha256": "198a99b99aa05c0643796ce2d1fa452a1f9da5d3143e666019eec5eb28da35ee",
+        "score": 0.755489
+      },
+      {
+        "id": "70a7f1739ea62ff47ba1",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 24",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 527,
+        "text": "Tips\n\n\n         ■  Information about these policies and practices should be made available in a variety of ways, for\n         example, in person, in writing, by telephone, in publications and on your organization’s website.\n         ■  The information presented should be consistent, regardless of the format.\n\n\n       Related links\n  ■PIPEDA Fair Information Principle 8 – Openness\n  ■10 tips for a better online privacy policy and improved privacy practice transparency\n   ■Guidelines for obtaining meaningful consent\n\n\n\n\n\n22",
+        "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+        "score": 0.667509
+      },
+      {
+        "id": "e60320876e0b3cf1a1b0",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 16",
+        "parser": "PyMuPDF",
+        "start": 890,
+        "end": 1466,
+        "text": ";\n           »  pilot testing or using focus groups to evaluate the understandability of documents;\n           »  involving user interaction / user experience (UI/UX) designers;\n           »  consulting with privacy experts and/or regulators; and\n           »  following established best practices or standards.\n\n\n       Related links\n  ■PIPEDA Fair Information Principle 3 – Consent (includes exceptions to the consent principle)\n   ■Guidelines for obtaining meaningful consent\n  ■Ten tips for a better online privacy policy and improved privacy practice transparency\n\n\n\n\n\n14",
+        "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+        "score": 0.576377
+      },
+      {
+        "id": "ac6566af0a3306813d8a",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 26",
+        "parser": "PyMuPDF",
+        "start": 883,
+        "end": 1498,
+        "text": "       situations create and develop solutions to limit the risks.\n\n\nSecuring Transmissions by Fax\n\n   •  When transmitting personal information by fax, take security precautions as recommended\n       in the OPC fact sheet, Faxing Personal Information available at http://www.privcom.gc.ca/ ; and\n   •   If you must send sensitive personal information, consider more secure alternatives to transmission by fax.\n\n\n\n\n\n                                                                                             office of the privacy commissioner of canada  PIPEDA Self-Assessment Tool                               26",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.340371
+      },
+      {
+        "id": "2fb8d29b23998fa7a8fc",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 7",
+        "parser": "PyMuPDF",
+        "start": 3738,
+        "end": 4184,
+        "text": "g for employees; and\n         ––  Auditing for compliance with good privacy management practices.\n\n\n2 Your privacy framework may be comprised of a single, overarching policy or a suite of smaller policies, all of which support the 10 principles.\n\n\n                                                                                             office of the privacy commissioner of canada  PIPEDA Self-Assessment Tool                               7",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.339011
       }
     ]
   }

@@ -8,6 +8,8 @@ scikit-learn
 joblib
 faiss-cpu
 fastembed
+onnxruntime
+tokenizers
 # For dataset recreation only:
 lxml
 reportlab

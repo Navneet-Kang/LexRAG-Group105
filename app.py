@@ -14,7 +14,7 @@ if HOSTED and not PASSWORD:
 app=FastAPI(title='LexRAG | Group 105',docs_url=None if HOSTED else '/docs',redoc_url=None if HOSTED else '/redoc',openapi_url=None if HOSTED else '/openapi.json')
 @app.get('/health')
 def health():
-    return {'status':'ok'}
+    return {'status':'ok','version':'2.0','embedding_backend':os.getenv('LEXRAG_EMBEDDINGS','neural')}
 @app.middleware('http')
 async def private_demo(request:Request, call_next):
     # A password gate protects the whole group demo, not separate tenant accounts.
@@ -74,10 +74,10 @@ class Query(BaseModel):
     size:int=1000
     overlap:int=100
     k:int=Field(default=5,ge=1,le=10)
-    engine:str='evidence'
+    engine:str='flan'
 @app.post('/api/query')
 def query(q:Query):
-    if q.engine not in ('evidence','ollama','tinyllama'):raise HTTPException(400,'Invalid answer mode')
+    if q.engine not in ('evidence','ollama','tinyllama','flan'):raise HTTPException(400,'Invalid answer mode')
     if HOSTED and q.engine=='tinyllama':raise HTTPException(400,'TinyLlama is local-only in hosted mode')
     if HOSTED and q.engine=='ollama' and not os.getenv('OLLAMA_BASE_URL'):raise HTTPException(503,'Hosted Ollama server is not configured. Use offline evidence mode.')
     t=time.perf_counter()
@@ -86,6 +86,6 @@ def query(q:Query):
         found=s.search(q.question,q.k)
     retrieval=round((time.perf_counter()-t)*1000,2)
     try: response,mode=answer(q.question,found,q.engine)
-    except Exception as e:raise HTTPException(503,f'LLM unavailable: {e}. Start Ollama or use evidence mode.')
+    except Exception as e:raise HTTPException(503,f'LLM unavailable: {e}. Install the selected model or choose evidence mode.')
     record=dict(query_id=str(uuid.uuid4()),question=q.question,answer=response,mode=mode,embedding=s.embedder.name,settings=q.model_dump(),retrieval_ms=retrieval,total_ms=round((time.perf_counter()-t)*1000,2),sources=found)
     return record
