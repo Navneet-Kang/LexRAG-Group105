@@ -1,0 +1,58 @@
+[
+  {
+    "filename": "pipeda_self_assessment.pdf",
+    "url": "https://www.priv.gc.ca/media/1966/pipeda_sa_tool_200807_e.pdf",
+    "provenance": "Official historical regulatory self-assessment tool",
+    "bytes": 647982,
+    "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+    "publisher": "Office of the Privacy Commissioner of Canada",
+    "pages": 53
+  },
+  {
+    "filename": "pipeda_speaking_notes.pdf",
+    "url": "https://www.priv.gc.ca/media/4895/bus_notes_eng.pdf",
+    "provenance": "Official presentation speaking notes",
+    "bytes": 127012,
+    "sha256": "d631f3de6863689d47e26c5cef0b7823efcff2eb9c7a4d006c8cddd92396150d",
+    "publisher": "Office of the Privacy Commissioner of Canada",
+    "pages": 9
+  },
+  {
+    "filename": "privacy_guide_business.pdf",
+    "url": "https://www.priv.gc.ca/media/2038/guide_org_e.pdf",
+    "provenance": "Official guide for businesses",
+    "bytes": 1814666,
+    "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+    "publisher": "Office of the Privacy Commissioner of Canada",
+    "pages": 43
+  },
+  {
+    "filename": "meaningful_consent.jpg",
+    "url": "https://www.priv.gc.ca/media/4949/info_mc_eng.jpg",
+    "provenance": "Official meaningful consent infographic",
+    "bytes": 305019,
+    "sha256": "2f82df1c79c347ae9114dc4cb8dcbe6358356e88053bf4e65d124ad63a27a03d",
+    "publisher": "Office of the Privacy Commissioner of Canada",
+    "pixels": [
+      612,
+      792
+    ]
+  },
+  {
+    "filename": "accountability.txt",
+    "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_accountability",
+    "provenance": "Official web content extracted to UTF-8",
+    "bytes": 4235,
+    "sha256": "506e724be1927e7598849cff8286db7ccf854f309c5ab1ed939a6dc9800a4b16",
+    "publisher": "Office of the Privacy Commissioner of Canada"
+  },
+  {
+    "filename": "privacy_policy_tips.pdf",
+    "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/appropriate-handling-of-personal-information/collecting-personal-information-and-consent/pp_info_201310/",
+    "provenance": "Official web fact sheet converted to short PDF; original page is HTML",
+    "bytes": 3897,
+    "sha256": "198a99b99aa05c0643796ce2d1fa452a1f9da5d3143e666019eec5eb28da35ee",
+    "publisher": "Office of the Privacy Commissioner of Canada",
+    "pages": 1
+  }
+]

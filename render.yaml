@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: lexrag-group105
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: LEXRAG_HOSTED
+        value: "1"
+      - key: LEXRAG_ACCESS_PASSWORD
+        generateValue: true
+      - key: LEXRAG_EMBEDDINGS
+        value: lsa

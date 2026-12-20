@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pymupdf
+pillow
+numpy
+scikit-learn
+joblib
+faiss-cpu
+fastembed
+# For dataset recreation only:
+lxml
+reportlab

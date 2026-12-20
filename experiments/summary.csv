@@ -1,0 +1,9 @@
+embedding,strategy,size,overlap,k,chunks,hit_at_k,mrr,mean_ms,build_seconds
+BAAI/bge-small-en-v1.5,fixed,500,50,3,582,0.6667,0.4861,97.576,91.64
+BAAI/bge-small-en-v1.5,fixed,500,50,5,582,0.6667,0.4861,90.17,91.64
+BAAI/bge-small-en-v1.5,fixed,1000,100,3,317,0.5833,0.4028,14.429,70.44
+BAAI/bge-small-en-v1.5,fixed,1000,100,5,317,0.6667,0.4194,14.888,70.44
+BAAI/bge-small-en-v1.5,recursive,500,50,3,656,0.5,0.3333,16.292,40.79
+BAAI/bge-small-en-v1.5,recursive,500,50,5,656,0.5833,0.3542,16.854,40.79
+BAAI/bge-small-en-v1.5,recursive,1000,100,3,337,0.6667,0.4583,13.86,36.26
+BAAI/bge-small-en-v1.5,recursive,1000,100,5,337,0.75,0.4792,13.497,36.26

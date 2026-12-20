@@ -1,0 +1,11 @@
+state/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.gguf
+*.onnx
+*.safetensors
+.DS_Store

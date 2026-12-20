@@ -1,0 +1,247 @@
+{
+  "seed": {
+    "added": 0,
+    "total": 337,
+    "files": 6,
+    "errors": [],
+    "embedding": "BAAI/bge-small-en-v1.5"
+  },
+  "evidence_query": {
+    "query_id": "ea0b1744-e7b7-4608-952b-fab5e95c6696",
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "answer": "[S1] to a third party for processing.\n You have appointed at least one person to be responsible for the\n  organization\u2019s overall compliance with PIPEDA.\n You have directed staff through policy, procedure or training to provide\n  the name, address and phone number of the PIPEDA contact person to\n  individuals when requested.\n You use contractual agreements to ensure a comparable level of privacy\n  protection is offered to personal information while it is in the custody\n  of a third party for processing.\n You have verified that third parties have implemented the privacy\n  controls stated in any contractual agreements.\n You are accountable for the protection of personal information.\n\n[S2] Checklist for Principle 10 \u2013 Challenging Compliance\n\n\n Statement                                                    Assessment                 Evidence                    Actions\n                                                               Met     Not Met     Partially\n                                                                                  Met\n You enable individuals to address compliance challenges to the designated\n  individual responsible for PIPEDA.\n You have policies and procedures in place for receiving and responding\n  to complaints or inquiries about your personal information handling policies\n and practices.\n You advise individuals or complainants of the existence of all relevant\n  complaint processes, including the right to make a complaint to a\n  regulatory body.\n You investigate all complaints you receive about your personal information\n  handling policies and practices.\n You modify your actions if a complaint is substantiated, and take steps",
+    "mode": "Extractive evidence (no LLM)",
+    "embedding": "BAAI/bge-small-en-v1.5",
+    "settings": {
+      "question": "Who should be responsible for PIPEDA compliance?",
+      "strategy": "recursive",
+      "size": 1000,
+      "overlap": 100,
+      "k": 5,
+      "engine": "evidence"
+    },
+    "retrieval_ms": 25.31,
+    "total_ms": 25.45,
+    "sources": [
+      {
+        "id": "d1674fb2096484cf579c",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 39",
+        "parser": "PyMuPDF",
+        "start": 883,
+        "end": 1569,
+        "text": " to a third party for processing.\n You have appointed at least one person to be responsible for the\n  organization\u2019s overall compliance with PIPEDA.\n You have directed staff through policy, procedure or training to provide\n  the name, address and phone number of the PIPEDA contact person to\n  individuals when requested.\n You use contractual agreements to ensure a comparable level of privacy\n  protection is offered to personal information while it is in the custody\n  of a third party for processing.\n You have verified that third parties have implemented the privacy\n  controls stated in any contractual agreements.\n You are accountable for the protection of personal information.\n\n",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.825984
+      },
+      {
+        "id": "6ee1961aeb0b575a1833",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 45",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 981,
+        "text": "Checklist for Principle 10 \u2013 Challenging Compliance\n\n\n Statement                                                    Assessment                 Evidence                    Actions\n                                                               Met     Not Met     Partially\n                                                                                  Met\n You enable individuals to address compliance challenges to the designated\n  individual responsible for PIPEDA.\n You have policies and procedures in place for receiving and responding\n  to complaints or inquiries about your personal information handling policies\n and practices.\n You advise individuals or complainants of the existence of all relevant\n  complaint processes, including the right to make a complaint to a\n  regulatory body.\n You investigate all complaints you receive about your personal information\n  handling policies and practices.\n You modify your actions if a complaint is substantiated, and take steps\n",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.825702
+      },
+      {
+        "id": "22fbbfa5ddcfca0b9893",
+        "filename": "accountability.txt",
+        "reference": "Text document",
+        "parser": "UTF-8",
+        "start": 0,
+        "end": 920,
+        "text": "PIPEDA Fair Information Principle 1 \u2013 Accountability\n\nYour responsibilities\n\nComply with all 10 fair information principles.\n\nAppoint someone to be responsible for your organization\u2019s PIPEDA compliance.\n\nProtect all personal information held by your organization, including any personal information you transfer to a third party for processing.\n\nDevelop and implement personal information policies and practices.\n\nHow to fulfill these responsibilities\n\nDevelop a privacy management program\n\nThis program should be designed, at a minimum, to comply with the law, including the 10 fair information principles.\n\nIt should identify your organization\u2019s designated privacy official, and communicate that person\u2019s name or title internally and externally (e.g. on your website or in publications).\n\nYour designated privacy official should have the support of senior management and the authority to intervene on privacy issues.\n\n",
+        "sha256": "506e724be1927e7598849cff8286db7ccf854f309c5ab1ed939a6dc9800a4b16",
+        "score": 0.821519
+      },
+      {
+        "id": "a1c76ded9d601b702f3c",
+        "filename": "pipeda_speaking_notes.pdf",
+        "reference": "Page 5",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 936,
+        "text": "Here are a few highlights for each principle, to give you a sense of what they mean and what you\ncan do to fulfill your responsibilities.\n\nIt is important for all businesses subject to PIPEDA to fully familiarize themselves and be\ncompliant with consent obligations \u2013 outlined in detail in this guidance.\n\n\n\nSLIDE 10 \u2013 Accountability\n\nYour organization is responsible for personal information under its control.\n\nDevelop and implement personal information policies and practices, and train your staff. Appoint\nsomeone in your business to be responsible for privacy compliance.\n\nMake sure your staff knows who this person is, and that customers can easily contact this person\nif needed.\n\nIt\u2019s also important to make sure your staff can explain your privacy policy to customers.\n\n\nSLIDE 11 \u2013 Identifying purpose\n\nClearly explain to your customers what personal information you\u2019re collecting and why, before\nor at the time of collection.\n\n",
+        "sha256": "d631f3de6863689d47e26c5cef0b7823efcff2eb9c7a4d006c8cddd92396150d",
+        "score": 0.818646
+      },
+      {
+        "id": "a3e0e6eb6a0ca31da398",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 3",
+        "parser": "PyMuPDF",
+        "start": 652,
+        "end": 1590,
+        "text": "r responsibilities under PIPEDA. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5\n\nFair information principles. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6\n    1  Be accountable. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7\n   2  Identify the purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10\n   3  Obtain valid, informed consent. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12\n   4  Limit collection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15\n   5  Limit use, disclosure and retention. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16\n   6 Be accurate. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18\n    7  Use appropriate safeguards. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19\n",
+        "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+        "score": 0.801158
+      }
+    ]
+  },
+  "json_export": true,
+  "csv_export": true,
+  "upload": {
+    "added": 2,
+    "total": 339,
+    "files": 7,
+    "errors": [],
+    "embedding": "BAAI/bge-small-en-v1.5"
+  },
+  "second_query": {
+    "query_id": "3328e3f6-2be5-4843-940d-b8bc40c9c010",
+    "question": "What does limiting collection mean?",
+    "answer": "[S1] Principle 4 \u2013 Limiting Collection\n\nThe collection of personal information shall be limited to that which is necessary for the purposes identified\nby the organization. Information shall be collected by fair and lawful means.\n\nYour Organization\u2019s Privacy Responsibilities\n\nUnder the \u201cLimiting Collection\u201d principle, your organization must:\n\n   \u2022  Limit its collection of personal information (the amount and the type)\n        to what is necessary for identified purposes;\n   \u2022  Never collect personal information indiscriminately;\n   \u2022  Collect personal information only by fair and lawful means, without misleading or deceiving\n       the individual about the purposes for collection, and without deception in obtaining consent; and\n   \u2022  Specify types of information collected as part of the organization\u2019s information handling policies\n      and practices, in accordance with the \u201cOpenness\u201d principle.\n\nHow to Meet these Objectives\n\nReview Collection Practices\n\n[S2] ,\n use and disclosure of personal information.\n\n\n\nChecklist for Principle 4 \u2013 Limiting Collection\n\n\n Statement                                                    Assessment                 Evidence                    Actions\n                                                               Met     Not Met     Partially\n                                                                                  Met\n You limit the amount and type of personal information you collect to\n what is necessary for the identified purpose.\n You collect information only by fair and lawful means.\n\n You have documented the specific types of information you collect\n  along with the purposes for collection.\n You have documented when you collect information from sources\n  other than the individual about whom it pertains.\n You distinguish between mandatory and optional collection of\n  personal information.\n You limit your collection of the SIN to legally established purposes.",
+    "mode": "Extractive evidence (no LLM)",
+    "embedding": "BAAI/bge-small-en-v1.5",
+    "settings": {
+      "question": "What does limiting collection mean?",
+      "strategy": "recursive",
+      "size": 1000,
+      "overlap": 100,
+      "k": 5,
+      "engine": "evidence"
+    },
+    "retrieval_ms": 28.03,
+    "total_ms": 28.11,
+    "sources": [
+      {
+        "id": "cca9e3d741e64fd62ab6",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 17",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 963,
+        "text": "Principle 4 \u2013 Limiting Collection\n\nThe collection of personal information shall be limited to that which is necessary for the purposes identified\nby the organization. Information shall be collected by fair and lawful means.\n\nYour Organization\u2019s Privacy Responsibilities\n\nUnder the \u201cLimiting Collection\u201d principle, your organization must:\n\n   \u2022  Limit its collection of personal information (the amount and the type)\n        to what is necessary for identified purposes;\n   \u2022  Never collect personal information indiscriminately;\n   \u2022  Collect personal information only by fair and lawful means, without misleading or deceiving\n       the individual about the purposes for collection, and without deception in obtaining consent; and\n   \u2022  Specify types of information collected as part of the organization\u2019s information handling policies\n      and practices, in accordance with the \u201cOpenness\u201d principle.\n\nHow to Meet these Objectives\n\nReview Collection Practices\n\n",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.728743
+      },
+      {
+        "id": "793aeaed846490575e8c",
+        "filename": "pipeda_self_assessment.pdf",
+        "reference": "Page 41",
+        "parser": "PyMuPDF",
+        "start": 1676,
+        "end": 2640,
+        "text": ",\n use and disclosure of personal information.\n\n\n\nChecklist for Principle 4 \u2013 Limiting Collection\n\n\n Statement                                                    Assessment                 Evidence                    Actions\n                                                               Met     Not Met     Partially\n                                                                                  Met\n You limit the amount and type of personal information you collect to\n what is necessary for the identified purpose.\n You collect information only by fair and lawful means.\n\n You have documented the specific types of information you collect\n  along with the purposes for collection.\n You have documented when you collect information from sources\n  other than the individual about whom it pertains.\n You distinguish between mandatory and optional collection of\n  personal information.\n You limit your collection of the SIN to legally established purposes.\n\n\n\n\n\n",
+        "sha256": "bc7c8c932456c597a36b4aff49335eacc890004da1cc3aed81817db4f804955f",
+        "score": 0.708549
+      },
+      {
+        "id": "da71a8a4e18d5f1e9490",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 17",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 851,
+        "text": "4  Limit collection\n\nYour responsibilities\n\n\u25a0Collect only the personal information your\n   organization needs to fulfill a legitimate identified\n  purpose.\n\u25a0Be honest about the reasons you are collecting\n   personal information.\n\u25a0Collect personal information by fair and lawful\n  means. This requirement is intended to prevent\n   organizations from collecting information by\n  misleading or deceiving about the purpose.\n\nHow to fulfill these responsibilities\n\n\u25a0Identify the kind of personal information you collect\n   in your information-handling policies and practices.         Related links\n\u25a0Limit the amount and type of information you                                     \u25a0PIPEDA Fair Information Principle 4 \u2013 Limiting\n   collect to what is needed for the identified purposes.                                                            Collection\n",
+        "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+        "score": 0.695409
+      },
+      {
+        "id": "54fb61850330505ed105",
+        "filename": "limiting_collection.txt",
+        "reference": "Text document",
+        "parser": "UTF-8",
+        "start": 827,
+        "end": 1224,
+        "text": "an lower the cost of collecting, storing, retaining and ultimately archiving or disposing of data.\n\nCollecting less information also reduces the risk and/or impact of loss or inappropriate access, use or disclosure.\n\nSource: https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/p_principle/principles/p_collection/",
+        "sha256": "08f928757300d6927215bc268643f996207c2d635e7b0f966b4ca28d2c2ecb40",
+        "score": 0.690843
+      },
+      {
+        "id": "ec363a9c97461f2f2a65",
+        "filename": "limiting_collection.txt",
+        "reference": "Text document",
+        "parser": "UTF-8",
+        "start": 0,
+        "end": 927,
+        "text": "PIPEDA Fair Information Principle 4 \u2013 Limiting Collection\n\nYour responsibilities\n\nCollect only the personal information your organization needs to fulfill a legitimate identified purpose.\n\nBe honest about the reasons you are collecting personal information.\n\nCollect personal information by fair and lawful means. This requirement is intended to prevent organizations from collecting information by misleading or deceiving about the purpose.\n\nHow to fulfill these responsibilities\n\nIdentify the kind of personal information you collect in your information-handling policies and practices.\n\nLimit the amount and type of information you collect to what is needed for the identified purposes.\n\nEnsure your staff can explain why your organization needs this information.\n\nTips\n\nBy reducing the amount of information gathered, you can lower the cost of collecting, storing, retaining and ultimately archiving or disposing of data.\n\n",
+        "sha256": "08f928757300d6927215bc268643f996207c2d635e7b0f966b4ca28d2c2ecb40",
+        "score": 0.675389
+      }
+    ]
+  },
+  "llm_query": {
+    "query_id": "e50f6c0c-1db0-430f-b0a8-cc2dab7c010e",
+    "question": "How many tips are in the fact sheet for a better online privacy policy?",
+    "answer": "[S1] 22 Tips",
+    "mode": "TinyLlama LLM (top source)",
+    "embedding": "BAAI/bge-small-en-v1.5",
+    "settings": {
+      "question": "How many tips are in the fact sheet for a better online privacy policy?",
+      "strategy": "recursive",
+      "size": 1000,
+      "overlap": 100,
+      "k": 5,
+      "engine": "tinyllama"
+    },
+    "retrieval_ms": 3111.99,
+    "total_ms": 58690.75,
+    "sources": [
+      {
+        "id": "70a7f1739ea62ff47ba1",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 24",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 527,
+        "text": "Tips\n\n\n         \u25a0  Information about these policies and practices should be made available in a variety of ways, for\n         example, in person, in writing, by telephone, in publications and on your organization\u2019s website.\n         \u25a0  The information presented should be consistent, regardless of the format.\n\n\n       Related links\n  \u25a0PIPEDA Fair Information Principle 8 \u2013 Openness\n  \u25a010 tips for a better online privacy policy and improved privacy practice transparency\n   \u25a0Guidelines for obtaining meaningful consent\n\n\n\n\n\n22",
+        "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+        "score": 0.750768
+      },
+      {
+        "id": "7971d48223b513605194",
+        "filename": "privacy_policy_tips.pdf",
+        "reference": "Page 1",
+        "parser": "PyMuPDF",
+        "start": 2411,
+        "end": 3140,
+        "text": "further\ninformation when and where website users may be faced with a privacy decision or question.\n\nAvoid writing in a \u2018legalistic\u2019 manner. Explain your practices in language that will be understood by the average visitor\nto your site.IKeep the document as short as possible, while providing the information people need to know.\n\nPay attention to the \u2018user-friendliness\u2019 of your privacy policy. This may include organizing your privacy policy into\nrelevant sections with clear headings, a hyper-linked table of contents, an executive summary or FAQs.\n\nSource: https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/appropriate-handling-of-personal-information/\ncollecting-personal-information-and-consent/pp_info_201310/",
+        "sha256": "198a99b99aa05c0643796ce2d1fa452a1f9da5d3143e666019eec5eb28da35ee",
+        "score": 0.71326
+      },
+      {
+        "id": "bdf53302f8e25c469389",
+        "filename": "privacy_policy_tips.pdf",
+        "reference": "Page 1",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 827,
+        "text": "10 Tips for a Better Online Privacy Policy and Improved\n              Privacy Practice Transparency\nOffice of the Privacy Commissioner of Canada | Web fact sheet converted to PDF for coursework.\nFact sheet: Ten Tips for a Better Online Privacy Policy and Improved Privacy Practice Transparency\n\n10 Tips for a Better Online Privacy Policy and Improved Privacy Practice Transparency\n\nEvery organization subject to the Personal Information Protection and Electronic Documents Act (PIPEDA) is required\nto make information available to individuals about its personal information management policies and practices. A good\nprivacy policy is one of the important ways in which an organization can meet this obligation, foster public trust and\nstrengthen customer loyalty.\n\nProvide information that is relevant to your users/customers\n\n",
+        "sha256": "198a99b99aa05c0643796ce2d1fa452a1f9da5d3143e666019eec5eb28da35ee",
+        "score": 0.7118
+      },
+      {
+        "id": "72be0921d777f4491731",
+        "filename": "privacy_guide_business.pdf",
+        "reference": "Page 11",
+        "parser": "PyMuPDF",
+        "start": 0,
+        "end": 586,
+        "text": "Tips\n\n\n    Train all staff so they can answer the following questions:\n\n     \u25a0 How do I respond to public inquiries regarding our organization\u2019s privacy policies?\n     \u25a0  What is valid and meaningful consent? When and how is it obtained?\n     \u25a0 How do I recognize and process requests for access to personal information?\n     \u25a0  To whom should I refer privacy-related complaints?\n     \u25a0  What are my organization\u2019s current or new initiatives relating to the protection of personal information?\n\n   When transferring personal information to third parties for processing outside Canada:\n\n",
+        "sha256": "d51ba0eb8ee05cba3852e802b8a571f8353b1ed0155de39b69a339abb9d67b83",
+        "score": 0.709322
+      },
+      {
+        "id": "c0aa06b39ed2dfce7d0c",
+        "filename": "privacy_policy_tips.pdf",
+        "reference": "Page 1",
+        "parser": "PyMuPDF",
+        "start": 727,
+        "end": 1643,
+        "text": "ust and\nstrengthen customer loyalty.\n\nProvide information that is relevant to your users/customers\n\nAvoid templates and boiler-plate language. Other organizations\u2019 privacy policies may serve as useful references for\nstyle, formatting, and/or approach, but your policy should be unique to your organization.\n\nMake it clear what personal information is collected and for what purpose. If you disclose personal information to \u201cthird\nparties\u201d, explain who those parties are, or what services they provide.\n\nWhile it is advisable to explain how cookies and similar technologies may be used on your site, don\u2019t stop there.\nPeople also want to know how the information they submit will be used and/or disclosed.\n\nExplain choices you offer regarding the collection, use or disclosure of their information (e.g. opting out of the use of\npersonal information for marketing purposes), and how they can exercise those choices.\n\n",
+        "sha256": "198a99b99aa05c0643796ce2d1fa452a1f9da5d3143e666019eec5eb28da35ee",
+        "score": 0.703171
+      }
+    ]
+  },
+  "llm_quote_guard_replay": {
+    "original_answer": "[S1] 22 Tips",
+    "literal_match": false,
+    "expected_behavior": "TinyLlama quote rejected",
+    "test_passed": true,
+    "note": "Guard tested against saved real output; original screenshot was captured before the guard."
+  }
+}

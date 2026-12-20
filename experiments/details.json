@@ -1,0 +1,2978 @@
+[
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "Appoint someone to be responsible",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 117.01273499988929,
+    "top_ids": [
+      "45e591fd21bc0e648cda",
+      "557ae6331d5ddca15f60",
+      "ee371b5eca3e84121a78"
+    ],
+    "scores": [
+      0.83377,
+      0.832573,
+      0.825648
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "accountability.txt"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What organizational support should the designated privacy official receive?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "support of senior management",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 99.21337899993432,
+    "top_ids": [
+      "b1c2fb96d9e6c98890ba",
+      "294bd99f0f9c4a18b779",
+      "bc97ca82789bd2cd09bd"
+    ],
+    "scores": [
+      0.810722,
+      0.796341,
+      0.779303
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What analysis is recommended before considering new privacy initiatives?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "privacy impact assessment and threat analysis",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 88.64235900000494,
+    "top_ids": [
+      "b85ca84f20ddb6c90f7d",
+      "09a09e60d22b68e9f2a6",
+      "b6a8724f6a6897fe7dbb"
+    ],
+    "scores": [
+      0.797838,
+      0.766867,
+      0.764841
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What should be explained about third parties in an online privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "explain who those parties are",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 96.6442779999852,
+    "top_ids": [
+      "11382db2defd42ada18e",
+      "a13c964df17cde2b6926",
+      "e07d83546a6c26d6da14"
+    ],
+    "scores": [
+      0.762216,
+      0.745412,
+      0.739878
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "Why avoid template language in a privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "unique to your organization",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 85.28475699995397,
+    "top_ids": [
+      "11382db2defd42ada18e",
+      "a89b327a6c29e0670a44",
+      "54019d6b9388e4836836"
+    ],
+    "scores": [
+      0.735237,
+      0.733599,
+      0.723942
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "How do cookies relate to transparency?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "cookies and similar technologies",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 146.94176800003333,
+    "top_ids": [
+      "11382db2defd42ada18e",
+      "541f68e82cda28a50881",
+      "de1ccf4fcc9667e8e010"
+    ],
+    "scores": [
+      0.692766,
+      0.684262,
+      0.671093
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What is the threshold for notifying affected customers about a breach?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 8",
+    "gold_phrase": "real risk of significant harm",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 85.81625300007545,
+    "top_ids": [
+      "9df9f17f07ec16554bbe",
+      "e6c460b869306f8bf2db",
+      "d2122aaf7ddba742bda1"
+    ],
+    "scores": [
+      0.752842,
+      0.734025,
+      0.722735
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "How many fair information principles are listed?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 4",
+    "gold_phrase": "Individual Access",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 96.52957499997683,
+    "top_ids": [
+      "8962d643aa8a1cf5cfbc",
+      "8dba0806940051d85df5",
+      "807fe22577e88626e43a"
+    ],
+    "scores": [
+      0.856622,
+      0.826684,
+      0.778351
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "How does the self-assessment guide describe retention and destruction?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 20",
+    "gold_phrase": "Retention and Destruction",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 73.47532500000398,
+    "top_ids": [
+      "b2aef164fc2619b1f9d2",
+      "dad96924b96c57c587f8",
+      "7614f7bbf68c480acd6c"
+    ],
+    "scores": [
+      0.73553,
+      0.703129,
+      0.697767
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What should an organization consider before selecting the form of consent?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 15",
+    "gold_phrase": "Appropriate Form of Consent",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 84.16622899994763,
+    "top_ids": [
+      "d32352cea883e497c39d",
+      "4fcab285d17a5a4b3796",
+      "2591a1c09dfaae0264de"
+    ],
+    "scores": [
+      0.833802,
+      0.79042,
+      0.782221
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What is the meaningful consent infographic about?",
+    "gold_file": "meaningful_consent.jpg",
+    "gold_ref": "Image 1",
+    "gold_phrase": "MEANINGFUL",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 99.90732400001434,
+    "top_ids": [
+      "de1ccf4fcc9667e8e010",
+      "541f68e82cda28a50881",
+      "e96f815b47a46f78c28a"
+    ],
+    "scores": [
+      0.789542,
+      0.787577,
+      0.75206
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "Which publication gives guidance on accountability with a management program?",
+    "gold_file": "privacy_guide_business.pdf",
+    "gold_ref": "Page 27",
+    "gold_phrase": "Getting Accountability Right",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 97.27626300002612,
+    "top_ids": [
+      "59e22fe7c891b7eb7a74",
+      "fa0b2ad93893cb7b881b",
+      "09a09e60d22b68e9f2a6"
+    ],
+    "scores": [
+      0.720154,
+      0.702084,
+      0.670192
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "Appoint someone to be responsible",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 85.55068500004381,
+    "top_ids": [
+      "45e591fd21bc0e648cda",
+      "557ae6331d5ddca15f60",
+      "ee371b5eca3e84121a78",
+      "1f1c4b14ccd4db7046c3",
+      "b0456c03af4006d3340a"
+    ],
+    "scores": [
+      0.83377,
+      0.832573,
+      0.825648,
+      0.813253,
+      0.810011
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "pipeda_self_assessment.pdf",
+      "pipeda_speaking_notes.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What organizational support should the designated privacy official receive?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "support of senior management",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 60.63505800000257,
+    "top_ids": [
+      "b1c2fb96d9e6c98890ba",
+      "294bd99f0f9c4a18b779",
+      "bc97ca82789bd2cd09bd",
+      "80664e1b93ccbb243238",
+      "637ace39a909b4d81b74"
+    ],
+    "scores": [
+      0.810722,
+      0.796341,
+      0.779303,
+      0.777269,
+      0.773206
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What analysis is recommended before considering new privacy initiatives?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "privacy impact assessment and threat analysis",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 77.80911200006813,
+    "top_ids": [
+      "b85ca84f20ddb6c90f7d",
+      "09a09e60d22b68e9f2a6",
+      "b6a8724f6a6897fe7dbb",
+      "d20dff7af006633f75a7",
+      "3759d5a66b2a16d8d2d3"
+    ],
+    "scores": [
+      0.797838,
+      0.766867,
+      0.764841,
+      0.760781,
+      0.760219
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What should be explained about third parties in an online privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "explain who those parties are",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 104.45986000001994,
+    "top_ids": [
+      "11382db2defd42ada18e",
+      "a13c964df17cde2b6926",
+      "e07d83546a6c26d6da14",
+      "541f68e82cda28a50881",
+      "66756ed0999b3b9e0ae5"
+    ],
+    "scores": [
+      0.762216,
+      0.745412,
+      0.739878,
+      0.73796,
+      0.737933
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "Why avoid template language in a privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "unique to your organization",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 106.38841299999058,
+    "top_ids": [
+      "11382db2defd42ada18e",
+      "a89b327a6c29e0670a44",
+      "54019d6b9388e4836836",
+      "dcc833eb3f930ae4a713",
+      "8b7aa87b17e96055917e"
+    ],
+    "scores": [
+      0.735237,
+      0.733599,
+      0.723942,
+      0.720893,
+      0.706345
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "How do cookies relate to transparency?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "cookies and similar technologies",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 79.00633799999923,
+    "top_ids": [
+      "11382db2defd42ada18e",
+      "541f68e82cda28a50881",
+      "de1ccf4fcc9667e8e010",
+      "54019d6b9388e4836836",
+      "dd6d8d407f13a17cc969"
+    ],
+    "scores": [
+      0.692766,
+      0.684262,
+      0.671093,
+      0.669929,
+      0.666269
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What is the threshold for notifying affected customers about a breach?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 8",
+    "gold_phrase": "real risk of significant harm",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 118.17949099997804,
+    "top_ids": [
+      "9df9f17f07ec16554bbe",
+      "e6c460b869306f8bf2db",
+      "d2122aaf7ddba742bda1",
+      "b8554a82d48596682cc1",
+      "9fcce2d9ff645a0a87a4"
+    ],
+    "scores": [
+      0.752842,
+      0.734025,
+      0.722735,
+      0.718292,
+      0.715612
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "How many fair information principles are listed?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 4",
+    "gold_phrase": "Individual Access",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 84.58537700005309,
+    "top_ids": [
+      "8962d643aa8a1cf5cfbc",
+      "8dba0806940051d85df5",
+      "807fe22577e88626e43a",
+      "67a8869777fcce6b7350",
+      "59e22fe7c891b7eb7a74"
+    ],
+    "scores": [
+      0.856622,
+      0.826684,
+      0.778351,
+      0.764252,
+      0.763621
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "How does the self-assessment guide describe retention and destruction?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 20",
+    "gold_phrase": "Retention and Destruction",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 90.39145700000972,
+    "top_ids": [
+      "b2aef164fc2619b1f9d2",
+      "dad96924b96c57c587f8",
+      "7614f7bbf68c480acd6c",
+      "db9157106133a95c40b0",
+      "f58932fb6155fe10518e"
+    ],
+    "scores": [
+      0.73553,
+      0.703129,
+      0.697767,
+      0.697674,
+      0.696395
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What should an organization consider before selecting the form of consent?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 15",
+    "gold_phrase": "Appropriate Form of Consent",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 97.96003600001768,
+    "top_ids": [
+      "d32352cea883e497c39d",
+      "4fcab285d17a5a4b3796",
+      "2591a1c09dfaae0264de",
+      "3759d5a66b2a16d8d2d3",
+      "b4b6ae4d1453f35e96ee"
+    ],
+    "scores": [
+      0.833802,
+      0.79042,
+      0.782221,
+      0.765335,
+      0.755285
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What is the meaningful consent infographic about?",
+    "gold_file": "meaningful_consent.jpg",
+    "gold_ref": "Image 1",
+    "gold_phrase": "MEANINGFUL",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 92.69705700000941,
+    "top_ids": [
+      "de1ccf4fcc9667e8e010",
+      "541f68e82cda28a50881",
+      "e96f815b47a46f78c28a",
+      "9cf5f5d1e12b88bc5915",
+      "c8c3a246781e9344ad3f"
+    ],
+    "scores": [
+      0.789542,
+      0.787577,
+      0.75206,
+      0.713789,
+      0.710426
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "Which publication gives guidance on accountability with a management program?",
+    "gold_file": "privacy_guide_business.pdf",
+    "gold_ref": "Page 27",
+    "gold_phrase": "Getting Accountability Right",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 84.37830399998347,
+    "top_ids": [
+      "59e22fe7c891b7eb7a74",
+      "fa0b2ad93893cb7b881b",
+      "09a09e60d22b68e9f2a6",
+      "a6d6a4740be213cd9f1f",
+      "30001de79b0d9c95d8d0"
+    ],
+    "scores": [
+      0.720154,
+      0.702084,
+      0.670192,
+      0.666072,
+      0.662152
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "accountability.txt",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "Appoint someone to be responsible",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 14.067473999944013,
+    "top_ids": [
+      "af0369b730f0951b5479",
+      "fc8cde81913348cb406b",
+      "11696e8a484cfcb95a16"
+    ],
+    "scores": [
+      0.817236,
+      0.813724,
+      0.812926
+    ],
+    "top_files": [
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf",
+      "accountability.txt"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What organizational support should the designated privacy official receive?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "support of senior management",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 15.062601999943581,
+    "top_ids": [
+      "d2e7761a858079392a7b",
+      "0ecdb1a83ccfd6a1d9c6",
+      "36a4cfdbe56053fc700a"
+    ],
+    "scores": [
+      0.782002,
+      0.780974,
+      0.766271
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What analysis is recommended before considering new privacy initiatives?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "privacy impact assessment and threat analysis",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 12.346411000066837,
+    "top_ids": [
+      "d14df190f3466be7782d",
+      "f1e50c325435fa09fcbd",
+      "fc49851f4466f9a9571d"
+    ],
+    "scores": [
+      0.777647,
+      0.777447,
+      0.770287
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What should be explained about third parties in an online privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "explain who those parties are",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 17.340973999921516,
+    "top_ids": [
+      "5c329fdd0e598859ffff",
+      "09225d2e840ef86206a7",
+      "c3e4f7d74570bb4a6afc"
+    ],
+    "scores": [
+      0.781294,
+      0.75815,
+      0.749714
+    ],
+    "top_files": [
+      "pipeda_speaking_notes.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "Why avoid template language in a privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "unique to your organization",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 14.598221000028389,
+    "top_ids": [
+      "09225d2e840ef86206a7",
+      "9b0f04adefea2d21df98",
+      "a517a3aa9e9691667308"
+    ],
+    "scores": [
+      0.721306,
+      0.720893,
+      0.72008
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "How do cookies relate to transparency?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "cookies and similar technologies",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 16.165502000035303,
+    "top_ids": [
+      "09225d2e840ef86206a7",
+      "9afeae6e5aaff5efb651",
+      "5c329fdd0e598859ffff"
+    ],
+    "scores": [
+      0.677897,
+      0.670959,
+      0.667156
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_speaking_notes.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What is the threshold for notifying affected customers about a breach?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 8",
+    "gold_phrase": "real risk of significant harm",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 16.773819000036383,
+    "top_ids": [
+      "a1d263f7498dee710d52",
+      "8e0d40ce4764814268af",
+      "5d0ccc146dab83453960"
+    ],
+    "scores": [
+      0.724513,
+      0.719354,
+      0.705379
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "How many fair information principles are listed?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 4",
+    "gold_phrase": "Individual Access",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 11.223228999938328,
+    "top_ids": [
+      "630b4e01a1d7b49fd892",
+      "fd68a4d65c570bd2f579",
+      "779accd4add6d2f05168"
+    ],
+    "scores": [
+      0.856622,
+      0.828867,
+      0.759523
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "How does the self-assessment guide describe retention and destruction?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 20",
+    "gold_phrase": "Retention and Destruction",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 17.392634999964685,
+    "top_ids": [
+      "e01692d3964c6d1405ef",
+      "d711f8cdc1fc0f0d126d",
+      "6779c38526cc88d89db2"
+    ],
+    "scores": [
+      0.708612,
+      0.698841,
+      0.694434
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What should an organization consider before selecting the form of consent?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 15",
+    "gold_phrase": "Appropriate Form of Consent",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 11.510987000065143,
+    "top_ids": [
+      "fd1ce6355e76416e822c",
+      "8e81432dd7c961ce86d4",
+      "63e63fba4494e7b6c136"
+    ],
+    "scores": [
+      0.803299,
+      0.766901,
+      0.760853
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What is the meaningful consent infographic about?",
+    "gold_file": "meaningful_consent.jpg",
+    "gold_ref": "Image 1",
+    "gold_phrase": "MEANINGFUL",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 12.715115999981208,
+    "top_ids": [
+      "2b7da9b5dab7c654ff76",
+      "750eb692019cafc59f48",
+      "797e080e4f2276bc13e2"
+    ],
+    "scores": [
+      0.729569,
+      0.715887,
+      0.706848
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "meaningful_consent.jpg",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "Which publication gives guidance on accountability with a management program?",
+    "gold_file": "privacy_guide_business.pdf",
+    "gold_ref": "Page 27",
+    "gold_phrase": "Getting Accountability Right",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 13.95127799992224,
+    "top_ids": [
+      "efa5d85e9781adb7e816",
+      "f8729c92ca41a134af10",
+      "bfa70fab5a8d42cba970"
+    ],
+    "scores": [
+      0.674696,
+      0.668786,
+      0.665043
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "Appoint someone to be responsible",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 14.457522000043355,
+    "top_ids": [
+      "af0369b730f0951b5479",
+      "fc8cde81913348cb406b",
+      "11696e8a484cfcb95a16",
+      "14b2102d00142d5297b0",
+      "8f87546808662e48d31d"
+    ],
+    "scores": [
+      0.817236,
+      0.813724,
+      0.812926,
+      0.787134,
+      0.78525
+    ],
+    "top_files": [
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What organizational support should the designated privacy official receive?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "support of senior management",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 16.92621200004396,
+    "top_ids": [
+      "d2e7761a858079392a7b",
+      "0ecdb1a83ccfd6a1d9c6",
+      "36a4cfdbe56053fc700a",
+      "c9c76ae1cdb78282f03e",
+      "c28e6813005a1dfd0b99"
+    ],
+    "scores": [
+      0.782002,
+      0.780974,
+      0.766271,
+      0.764832,
+      0.760074
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What analysis is recommended before considering new privacy initiatives?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "privacy impact assessment and threat analysis",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 13.399375000062719,
+    "top_ids": [
+      "d14df190f3466be7782d",
+      "f1e50c325435fa09fcbd",
+      "fc49851f4466f9a9571d",
+      "6d9e26b5821b737b3602",
+      "6779c38526cc88d89db2"
+    ],
+    "scores": [
+      0.777647,
+      0.777447,
+      0.770287,
+      0.757911,
+      0.756809
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What should be explained about third parties in an online privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "explain who those parties are",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 16.204990000005637,
+    "top_ids": [
+      "5c329fdd0e598859ffff",
+      "09225d2e840ef86206a7",
+      "c3e4f7d74570bb4a6afc",
+      "57f69bb4b32cedcadcec",
+      "e4e8a0f4c999f23f6d15"
+    ],
+    "scores": [
+      0.781294,
+      0.75815,
+      0.749714,
+      0.740449,
+      0.73395
+    ],
+    "top_files": [
+      "pipeda_speaking_notes.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "Why avoid template language in a privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "unique to your organization",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 12.824778999970476,
+    "top_ids": [
+      "09225d2e840ef86206a7",
+      "9b0f04adefea2d21df98",
+      "a517a3aa9e9691667308",
+      "5c329fdd0e598859ffff",
+      "8c267e1dec0008da39ba"
+    ],
+    "scores": [
+      0.721306,
+      0.720893,
+      0.72008,
+      0.717192,
+      0.708582
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "How do cookies relate to transparency?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "cookies and similar technologies",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 9.887471999945774,
+    "top_ids": [
+      "09225d2e840ef86206a7",
+      "9afeae6e5aaff5efb651",
+      "5c329fdd0e598859ffff",
+      "504f2417033de3c3e0d2",
+      "9b0f04adefea2d21df98"
+    ],
+    "scores": [
+      0.677897,
+      0.670959,
+      0.667156,
+      0.659867,
+      0.658279
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_speaking_notes.pdf",
+      "privacy_policy_tips.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What is the threshold for notifying affected customers about a breach?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 8",
+    "gold_phrase": "real risk of significant harm",
+    "hit": 1,
+    "rr": 0.2,
+    "latency_ms": 13.167525999961072,
+    "top_ids": [
+      "a1d263f7498dee710d52",
+      "8e0d40ce4764814268af",
+      "5d0ccc146dab83453960",
+      "a1aef41054a4a1af6dfd",
+      "dd7df0386e9c33d457c1"
+    ],
+    "scores": [
+      0.724513,
+      0.719354,
+      0.705379,
+      0.702504,
+      0.702459
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "How many fair information principles are listed?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 4",
+    "gold_phrase": "Individual Access",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 12.473342000021148,
+    "top_ids": [
+      "630b4e01a1d7b49fd892",
+      "fd68a4d65c570bd2f579",
+      "779accd4add6d2f05168",
+      "7c1045581e898c7a2b48",
+      "539bfbe679fdb8ed22aa"
+    ],
+    "scores": [
+      0.856622,
+      0.828867,
+      0.759523,
+      0.749307,
+      0.735092
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "How does the self-assessment guide describe retention and destruction?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 20",
+    "gold_phrase": "Retention and Destruction",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 16.62216400006855,
+    "top_ids": [
+      "e01692d3964c6d1405ef",
+      "d711f8cdc1fc0f0d126d",
+      "6779c38526cc88d89db2",
+      "6d9e26b5821b737b3602",
+      "86c4cbabc669730ba616"
+    ],
+    "scores": [
+      0.708612,
+      0.698841,
+      0.694434,
+      0.693121,
+      0.678377
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What should an organization consider before selecting the form of consent?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 15",
+    "gold_phrase": "Appropriate Form of Consent",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 15.657902999919315,
+    "top_ids": [
+      "fd1ce6355e76416e822c",
+      "8e81432dd7c961ce86d4",
+      "63e63fba4494e7b6c136",
+      "9fbbf7b11a25f599abe4",
+      "5c51ca0b62ff10411d32"
+    ],
+    "scores": [
+      0.803299,
+      0.766901,
+      0.760853,
+      0.755267,
+      0.749077
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What is the meaningful consent infographic about?",
+    "gold_file": "meaningful_consent.jpg",
+    "gold_ref": "Image 1",
+    "gold_phrase": "MEANINGFUL",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 12.856670000019221,
+    "top_ids": [
+      "2b7da9b5dab7c654ff76",
+      "750eb692019cafc59f48",
+      "797e080e4f2276bc13e2",
+      "130cb23a5d5ae74ae2f2",
+      "e749c13313bfef64037b"
+    ],
+    "scores": [
+      0.729569,
+      0.715887,
+      0.706848,
+      0.695526,
+      0.692148
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "meaningful_consent.jpg",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "Which publication gives guidance on accountability with a management program?",
+    "gold_file": "privacy_guide_business.pdf",
+    "gold_ref": "Page 27",
+    "gold_phrase": "Getting Accountability Right",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 24.175512000056187,
+    "top_ids": [
+      "efa5d85e9781adb7e816",
+      "f8729c92ca41a134af10",
+      "bfa70fab5a8d42cba970",
+      "c9c76ae1cdb78282f03e",
+      "aa90b696d897ee099252"
+    ],
+    "scores": [
+      0.674696,
+      0.668786,
+      0.665043,
+      0.661431,
+      0.656366
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "accountability.txt"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "Appoint someone to be responsible",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 14.641669000070578,
+    "top_ids": [
+      "3a8c767aa72a14085f55",
+      "95c1ed94e1a829f6f14b",
+      "a60ed3347b0142ebb8d0"
+    ],
+    "scores": [
+      0.850014,
+      0.828284,
+      0.827578
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What organizational support should the designated privacy official receive?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "support of senior management",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 14.987299000040366,
+    "top_ids": [
+      "cb24b874ed6263ff1320",
+      "3408f5c7e3caaec81e0c",
+      "45d5e7f71b0dc818cf97"
+    ],
+    "scores": [
+      0.806819,
+      0.800968,
+      0.799258
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What analysis is recommended before considering new privacy initiatives?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "privacy impact assessment and threat analysis",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 16.225442000063595,
+    "top_ids": [
+      "bae619b3f61391acb30b",
+      "eadc5cc12959bfa58cb2",
+      "cd3445a44510ea7e17c2"
+    ],
+    "scores": [
+      0.795425,
+      0.773955,
+      0.771669
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What should be explained about third parties in an online privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "explain who those parties are",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 18.064314000071136,
+    "top_ids": [
+      "4ccda7a02cc258cc8a37",
+      "b07b299cd28434384db5",
+      "16ec7940e1273aad2af3"
+    ],
+    "scores": [
+      0.765737,
+      0.761043,
+      0.751179
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "Why avoid template language in a privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "unique to your organization",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 15.5061589999832,
+    "top_ids": [
+      "b07b299cd28434384db5",
+      "53401b365fb111680ad8",
+      "8fa9ee760899b35bc331"
+    ],
+    "scores": [
+      0.78957,
+      0.710808,
+      0.709235
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "How do cookies relate to transparency?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "cookies and similar technologies",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 18.04575299991029,
+    "top_ids": [
+      "d8d9e2fb908f9cf84523",
+      "635019c030ca32891e04",
+      "91e727aa500061a87f10"
+    ],
+    "scores": [
+      0.679416,
+      0.677225,
+      0.669196
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What is the threshold for notifying affected customers about a breach?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 8",
+    "gold_phrase": "real risk of significant harm",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 11.968485000011242,
+    "top_ids": [
+      "a98fb67a00773679eabe",
+      "2387d26e31b4b8bc6706",
+      "0c93cfbea051953331c3"
+    ],
+    "scores": [
+      0.757271,
+      0.715962,
+      0.713978
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "How many fair information principles are listed?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 4",
+    "gold_phrase": "Individual Access",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 12.157429000012598,
+    "top_ids": [
+      "337703d476f97d324362",
+      "a5d84a5f2e431a6c667a",
+      "2c2f9095f169e2b1b813"
+    ],
+    "scores": [
+      0.856622,
+      0.816424,
+      0.790056
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "How does the self-assessment guide describe retention and destruction?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 20",
+    "gold_phrase": "Retention and Destruction",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 14.244781999991574,
+    "top_ids": [
+      "afdb58e26bb003220993",
+      "c69f85f91ad602c55d41",
+      "48c9489f1e8ecfc7495c"
+    ],
+    "scores": [
+      0.711469,
+      0.71037,
+      0.693862
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What should an organization consider before selecting the form of consent?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 15",
+    "gold_phrase": "Appropriate Form of Consent",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 19.50664000003144,
+    "top_ids": [
+      "90545052baeeb21b3d79",
+      "6f88f2fbd083728a2e3b",
+      "2dcd74b3129a6aaa4d24"
+    ],
+    "scores": [
+      0.831848,
+      0.772189,
+      0.771113
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "What is the meaningful consent infographic about?",
+    "gold_file": "meaningful_consent.jpg",
+    "gold_ref": "Image 1",
+    "gold_phrase": "MEANINGFUL",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 19.41892700006065,
+    "top_ids": [
+      "4cb564cf379e7e4fb3cf",
+      "2eeec901114d12cf67ea",
+      "24673dcc470f488b188f"
+    ],
+    "scores": [
+      0.754725,
+      0.707759,
+      0.703023
+    ],
+    "top_files": [
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "question": "Which publication gives guidance on accountability with a management program?",
+    "gold_file": "privacy_guide_business.pdf",
+    "gold_ref": "Page 27",
+    "gold_phrase": "Getting Accountability Right",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 20.740344000046207,
+    "top_ids": [
+      "6e5ed7e559bcd2b79257",
+      "a98f5b0a11bee1cbfcfb",
+      "fd8424847da6459579c6"
+    ],
+    "scores": [
+      0.685347,
+      0.668641,
+      0.664611
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "Appoint someone to be responsible",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 13.744962000032501,
+    "top_ids": [
+      "3a8c767aa72a14085f55",
+      "95c1ed94e1a829f6f14b",
+      "a60ed3347b0142ebb8d0",
+      "fe6ce31369fbe7e71acf",
+      "fca47fd53346946a01ca"
+    ],
+    "scores": [
+      0.850014,
+      0.828284,
+      0.827578,
+      0.818959,
+      0.806131
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What organizational support should the designated privacy official receive?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "support of senior management",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 17.239936000009948,
+    "top_ids": [
+      "cb24b874ed6263ff1320",
+      "3408f5c7e3caaec81e0c",
+      "45d5e7f71b0dc818cf97",
+      "2c73f988f54fe5f7a3b9",
+      "c8bc6dfa345acd59ad5f"
+    ],
+    "scores": [
+      0.806819,
+      0.800968,
+      0.799258,
+      0.790408,
+      0.774769
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What analysis is recommended before considering new privacy initiatives?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "privacy impact assessment and threat analysis",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 12.702632000014091,
+    "top_ids": [
+      "bae619b3f61391acb30b",
+      "eadc5cc12959bfa58cb2",
+      "cd3445a44510ea7e17c2",
+      "24673dcc470f488b188f",
+      "772ad9d618bcc03071e4"
+    ],
+    "scores": [
+      0.795425,
+      0.773955,
+      0.771669,
+      0.767511,
+      0.762032
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What should be explained about third parties in an online privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "explain who those parties are",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 11.009328000000096,
+    "top_ids": [
+      "4ccda7a02cc258cc8a37",
+      "b07b299cd28434384db5",
+      "16ec7940e1273aad2af3",
+      "7ca7528a7ee7d9dbe5cd",
+      "599e0813fbe95f8f2834"
+    ],
+    "scores": [
+      0.765737,
+      0.761043,
+      0.751179,
+      0.733678,
+      0.729792
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_speaking_notes.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "Why avoid template language in a privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "unique to your organization",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 19.24391199997899,
+    "top_ids": [
+      "b07b299cd28434384db5",
+      "53401b365fb111680ad8",
+      "8fa9ee760899b35bc331",
+      "d89dda473ce76c1f2cc1",
+      "b5ed45862282c975fe6c"
+    ],
+    "scores": [
+      0.78957,
+      0.710808,
+      0.709235,
+      0.706569,
+      0.702659
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "How do cookies relate to transparency?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "cookies and similar technologies",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 20.064622999939274,
+    "top_ids": [
+      "d8d9e2fb908f9cf84523",
+      "635019c030ca32891e04",
+      "91e727aa500061a87f10",
+      "367b3aa195047586d8de",
+      "d167417a7499edaf8a8b"
+    ],
+    "scores": [
+      0.679416,
+      0.677225,
+      0.669196,
+      0.662764,
+      0.657346
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What is the threshold for notifying affected customers about a breach?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 8",
+    "gold_phrase": "real risk of significant harm",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 20.36488500004907,
+    "top_ids": [
+      "a98fb67a00773679eabe",
+      "2387d26e31b4b8bc6706",
+      "0c93cfbea051953331c3",
+      "65f0067c8a84caeee109",
+      "d565b9a5bd7052020e62"
+    ],
+    "scores": [
+      0.757271,
+      0.715962,
+      0.713978,
+      0.706215,
+      0.700981
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "How many fair information principles are listed?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 4",
+    "gold_phrase": "Individual Access",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 15.4891200000975,
+    "top_ids": [
+      "337703d476f97d324362",
+      "a5d84a5f2e431a6c667a",
+      "2c2f9095f169e2b1b813",
+      "f0510aa9d229692aee07",
+      "10338363ad53c76794f8"
+    ],
+    "scores": [
+      0.856622,
+      0.816424,
+      0.790056,
+      0.787176,
+      0.77485
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "How does the self-assessment guide describe retention and destruction?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 20",
+    "gold_phrase": "Retention and Destruction",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 23.15817400005926,
+    "top_ids": [
+      "afdb58e26bb003220993",
+      "c69f85f91ad602c55d41",
+      "48c9489f1e8ecfc7495c",
+      "891b3f1333e8eac37ed4",
+      "cd3445a44510ea7e17c2"
+    ],
+    "scores": [
+      0.711469,
+      0.71037,
+      0.693862,
+      0.69248,
+      0.691527
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What should an organization consider before selecting the form of consent?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 15",
+    "gold_phrase": "Appropriate Form of Consent",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 19.01396100004149,
+    "top_ids": [
+      "90545052baeeb21b3d79",
+      "6f88f2fbd083728a2e3b",
+      "2dcd74b3129a6aaa4d24",
+      "ec3e184665ec6def75df",
+      "b3504bfbcdaa2e92885c"
+    ],
+    "scores": [
+      0.831848,
+      0.772189,
+      0.771113,
+      0.770148,
+      0.766101
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "What is the meaningful consent infographic about?",
+    "gold_file": "meaningful_consent.jpg",
+    "gold_ref": "Image 1",
+    "gold_phrase": "MEANINGFUL",
+    "hit": 1,
+    "rr": 0.25,
+    "latency_ms": 15.186141999947722,
+    "top_ids": [
+      "4cb564cf379e7e4fb3cf",
+      "2eeec901114d12cf67ea",
+      "24673dcc470f488b188f",
+      "5988ec537372f38ac938",
+      "f0510aa9d229692aee07"
+    ],
+    "scores": [
+      0.754725,
+      0.707759,
+      0.703023,
+      0.697476,
+      0.693471
+    ],
+    "top_files": [
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "meaningful_consent.jpg",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "question": "Which publication gives guidance on accountability with a management program?",
+    "gold_file": "privacy_guide_business.pdf",
+    "gold_ref": "Page 27",
+    "gold_phrase": "Getting Accountability Right",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 15.030217000003177,
+    "top_ids": [
+      "6e5ed7e559bcd2b79257",
+      "a98f5b0a11bee1cbfcfb",
+      "fd8424847da6459579c6",
+      "4633fa9423298b3ac8b2",
+      "f7d7b45302c9f7e6b758"
+    ],
+    "scores": [
+      0.685347,
+      0.668641,
+      0.664611,
+      0.659921,
+      0.652772
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "Appoint someone to be responsible",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 13.423352000017985,
+    "top_ids": [
+      "d1674fb2096484cf579c",
+      "6ee1961aeb0b575a1833",
+      "22fbbfa5ddcfca0b9893"
+    ],
+    "scores": [
+      0.825984,
+      0.825702,
+      0.821519
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "accountability.txt"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What organizational support should the designated privacy official receive?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "support of senior management",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 10.18849299998692,
+    "top_ids": [
+      "8ccf5ccbfb3574f1e7cb",
+      "071bc52b4759f8333e30",
+      "99ae263afe99eda61de3"
+    ],
+    "scores": [
+      0.809944,
+      0.795058,
+      0.782103
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What analysis is recommended before considering new privacy initiatives?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "privacy impact assessment and threat analysis",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 9.875531000034243,
+    "top_ids": [
+      "8ccf5ccbfb3574f1e7cb",
+      "5159c4a526791a973651",
+      "36ee29dd35c9f4278d47"
+    ],
+    "scores": [
+      0.78507,
+      0.7615,
+      0.758206
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What should be explained about third parties in an online privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "explain who those parties are",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 12.125205000074857,
+    "top_ids": [
+      "c0aa06b39ed2dfce7d0c",
+      "b2f7d532a34a71b82d0a",
+      "e25bd94a35f132c34c53"
+    ],
+    "scores": [
+      0.786921,
+      0.762835,
+      0.754887
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "Why avoid template language in a privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "unique to your organization",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 15.601353999954881,
+    "top_ids": [
+      "c0aa06b39ed2dfce7d0c",
+      "e25bd94a35f132c34c53",
+      "b2f7d532a34a71b82d0a"
+    ],
+    "scores": [
+      0.741439,
+      0.717523,
+      0.711188
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_speaking_notes.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "How do cookies relate to transparency?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "cookies and similar technologies",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 13.034228000037729,
+    "top_ids": [
+      "c0aa06b39ed2dfce7d0c",
+      "e25bd94a35f132c34c53",
+      "bdf53302f8e25c469389"
+    ],
+    "scores": [
+      0.67237,
+      0.671229,
+      0.658135
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_policy_tips.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What is the threshold for notifying affected customers about a breach?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 8",
+    "gold_phrase": "real risk of significant harm",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 13.866441999994095,
+    "top_ids": [
+      "8734e6cdfb46a6794518",
+      "36f10fbbe4b5990aac68",
+      "201ec6a9499e34368f53"
+    ],
+    "scores": [
+      0.727612,
+      0.726962,
+      0.718108
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "How many fair information principles are listed?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 4",
+    "gold_phrase": "Individual Access",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 11.320641999986947,
+    "top_ids": [
+      "e297e19fb557b9ee0aff",
+      "9a8551e1290c5e95aea5",
+      "e53b889503a2e16d799a"
+    ],
+    "scores": [
+      0.856622,
+      0.818732,
+      0.751839
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "How does the self-assessment guide describe retention and destruction?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 20",
+    "gold_phrase": "Retention and Destruction",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 27.511671999945975,
+    "top_ids": [
+      "be98388f9e6324c3d7d5",
+      "0a0aae7765c93492dcda",
+      "5159c4a526791a973651"
+    ],
+    "scores": [
+      0.707808,
+      0.707258,
+      0.706841
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What should an organization consider before selecting the form of consent?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 15",
+    "gold_phrase": "Appropriate Form of Consent",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 13.085275999969781,
+    "top_ids": [
+      "d41c55021f41584ae54f",
+      "9d520e33c3841245664d",
+      "c789a9a5787cdc7809b2"
+    ],
+    "scores": [
+      0.809286,
+      0.788263,
+      0.763509
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "What is the meaningful consent infographic about?",
+    "gold_file": "meaningful_consent.jpg",
+    "gold_ref": "Image 1",
+    "gold_phrase": "MEANINGFUL",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 13.681765999990603,
+    "top_ids": [
+      "a04cf31195988ad266b6",
+      "c4beec1c6df9e69eeba7",
+      "79743a7da9278b2d1fc3"
+    ],
+    "scores": [
+      0.729569,
+      0.720051,
+      0.715887
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "meaningful_consent.jpg"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "question": "Which publication gives guidance on accountability with a management program?",
+    "gold_file": "privacy_guide_business.pdf",
+    "gold_ref": "Page 27",
+    "gold_phrase": "Getting Accountability Right",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 12.606552999955056,
+    "top_ids": [
+      "99ae263afe99eda61de3",
+      "8ccf5ccbfb3574f1e7cb",
+      "5d6809576d9e6441b0f3"
+    ],
+    "scores": [
+      0.681202,
+      0.666691,
+      0.655443
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "Who should be responsible for PIPEDA compliance?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "Appoint someone to be responsible",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 12.244591000012406,
+    "top_ids": [
+      "d1674fb2096484cf579c",
+      "6ee1961aeb0b575a1833",
+      "22fbbfa5ddcfca0b9893",
+      "a1c76ded9d601b702f3c",
+      "a3e0e6eb6a0ca31da398"
+    ],
+    "scores": [
+      0.825984,
+      0.825702,
+      0.821519,
+      0.818646,
+      0.801158
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "accountability.txt",
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What organizational support should the designated privacy official receive?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "support of senior management",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 12.518247000002702,
+    "top_ids": [
+      "8ccf5ccbfb3574f1e7cb",
+      "071bc52b4759f8333e30",
+      "99ae263afe99eda61de3",
+      "c4cf1b1cef317b77caf8",
+      "68a7b07fe00d2cf711aa"
+    ],
+    "scores": [
+      0.809944,
+      0.795058,
+      0.782103,
+      0.764944,
+      0.759613
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What analysis is recommended before considering new privacy initiatives?",
+    "gold_file": "accountability.txt",
+    "gold_ref": "Text document",
+    "gold_phrase": "privacy impact assessment and threat analysis",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 12.080605999926775,
+    "top_ids": [
+      "8ccf5ccbfb3574f1e7cb",
+      "5159c4a526791a973651",
+      "36ee29dd35c9f4278d47",
+      "7f940397ffb2a13e169f",
+      "6c05419d29253cac335d"
+    ],
+    "scores": [
+      0.78507,
+      0.7615,
+      0.758206,
+      0.756785,
+      0.748241
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What should be explained about third parties in an online privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "explain who those parties are",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 13.448561000018344,
+    "top_ids": [
+      "c0aa06b39ed2dfce7d0c",
+      "b2f7d532a34a71b82d0a",
+      "e25bd94a35f132c34c53",
+      "745d0728034ffd5a904f",
+      "7971d48223b513605194"
+    ],
+    "scores": [
+      0.786921,
+      0.762835,
+      0.754887,
+      0.752307,
+      0.746218
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_policy_tips.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "Why avoid template language in a privacy policy?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "unique to your organization",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 13.095963999944615,
+    "top_ids": [
+      "c0aa06b39ed2dfce7d0c",
+      "e25bd94a35f132c34c53",
+      "b2f7d532a34a71b82d0a",
+      "c89684b3f373c90f2bf9",
+      "7971d48223b513605194"
+    ],
+    "scores": [
+      0.741439,
+      0.717523,
+      0.711188,
+      0.710307,
+      0.709691
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_policy_tips.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "How do cookies relate to transparency?",
+    "gold_file": "privacy_policy_tips.pdf",
+    "gold_ref": "Page 1",
+    "gold_phrase": "cookies and similar technologies",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 11.71546299997317,
+    "top_ids": [
+      "c0aa06b39ed2dfce7d0c",
+      "e25bd94a35f132c34c53",
+      "bdf53302f8e25c469389",
+      "e41cdb18d622a5c0ef65",
+      "c89684b3f373c90f2bf9"
+    ],
+    "scores": [
+      0.67237,
+      0.671229,
+      0.658135,
+      0.65224,
+      0.649669
+    ],
+    "top_files": [
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_policy_tips.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What is the threshold for notifying affected customers about a breach?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 8",
+    "gold_phrase": "real risk of significant harm",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 18.799621999960436,
+    "top_ids": [
+      "8734e6cdfb46a6794518",
+      "36f10fbbe4b5990aac68",
+      "201ec6a9499e34368f53",
+      "a7f37dc47c470c92ab5b",
+      "57ab173a59da74b99aaf"
+    ],
+    "scores": [
+      0.727612,
+      0.726962,
+      0.718108,
+      0.705465,
+      0.705205
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "How many fair information principles are listed?",
+    "gold_file": "pipeda_speaking_notes.pdf",
+    "gold_ref": "Page 4",
+    "gold_phrase": "Individual Access",
+    "hit": 1,
+    "rr": 0.5,
+    "latency_ms": 14.093483000010565,
+    "top_ids": [
+      "e297e19fb557b9ee0aff",
+      "9a8551e1290c5e95aea5",
+      "e53b889503a2e16d799a",
+      "eed59c7aeb0f67343225",
+      "22fbbfa5ddcfca0b9893"
+    ],
+    "scores": [
+      0.856622,
+      0.818732,
+      0.751839,
+      0.74222,
+      0.729586
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "pipeda_speaking_notes.pdf",
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "accountability.txt"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "How does the self-assessment guide describe retention and destruction?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 20",
+    "gold_phrase": "Retention and Destruction",
+    "hit": 1,
+    "rr": 0.25,
+    "latency_ms": 15.800164000097539,
+    "top_ids": [
+      "be98388f9e6324c3d7d5",
+      "0a0aae7765c93492dcda",
+      "5159c4a526791a973651",
+      "310deece003889c2e4d7",
+      "36ee29dd35c9f4278d47"
+    ],
+    "scores": [
+      0.707808,
+      0.707258,
+      0.706841,
+      0.702275,
+      0.700105
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What should an organization consider before selecting the form of consent?",
+    "gold_file": "pipeda_self_assessment.pdf",
+    "gold_ref": "Page 15",
+    "gold_phrase": "Appropriate Form of Consent",
+    "hit": 1,
+    "rr": 1.0,
+    "latency_ms": 12.325476999990315,
+    "top_ids": [
+      "d41c55021f41584ae54f",
+      "9d520e33c3841245664d",
+      "c789a9a5787cdc7809b2",
+      "ac6cabc3fefad7aa38db",
+      "7216268eacd7e1830348"
+    ],
+    "scores": [
+      0.809286,
+      0.788263,
+      0.763509,
+      0.760103,
+      0.757919
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "What is the meaningful consent infographic about?",
+    "gold_file": "meaningful_consent.jpg",
+    "gold_ref": "Image 1",
+    "gold_phrase": "MEANINGFUL",
+    "hit": 1,
+    "rr": 0.3333333333333333,
+    "latency_ms": 13.889915999925506,
+    "top_ids": [
+      "a04cf31195988ad266b6",
+      "c4beec1c6df9e69eeba7",
+      "79743a7da9278b2d1fc3",
+      "e60320876e0b3cf1a1b0",
+      "9d520e33c3841245664d"
+    ],
+    "scores": [
+      0.729569,
+      0.720051,
+      0.715887,
+      0.709759,
+      0.693978
+    ],
+    "top_files": [
+      "privacy_guide_business.pdf",
+      "privacy_guide_business.pdf",
+      "meaningful_consent.jpg",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf"
+    ]
+  },
+  {
+    "strategy": "recursive",
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "question": "Which publication gives guidance on accountability with a management program?",
+    "gold_file": "privacy_guide_business.pdf",
+    "gold_ref": "Page 27",
+    "gold_phrase": "Getting Accountability Right",
+    "hit": 0,
+    "rr": 0,
+    "latency_ms": 11.947198000029857,
+    "top_ids": [
+      "99ae263afe99eda61de3",
+      "8ccf5ccbfb3574f1e7cb",
+      "5d6809576d9e6441b0f3",
+      "2e78247fd63129f4abd7",
+      "3e366e601a7f3c493adb"
+    ],
+    "scores": [
+      0.681202,
+      0.666691,
+      0.655443,
+      0.654242,
+      0.651235
+    ],
+    "top_files": [
+      "pipeda_self_assessment.pdf",
+      "privacy_guide_business.pdf",
+      "pipeda_self_assessment.pdf",
+      "pipeda_self_assessment.pdf",
+      "accountability.txt"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+.git
+.venv
+state
+__pycache__
+**/__pycache__
+.env
+.env.*
+*.gguf
+*.onnx
+*.safetensors
+screenshots
+experiments
+demo_upload
